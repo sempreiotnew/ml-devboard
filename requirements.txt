@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+joblib
+scipy
+matplotlib
+plotly
+dash
+pyserial
+imblearn
+torch
